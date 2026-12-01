@@ -6,5 +6,5 @@ permissions:
 
 jobs:
   dependency-review:
-    uses: health-informatics-uon/workflows/.github/workflows/dependency-review.yml@83cde33d81849fd85749625bf26326a30128e6ce # v 1.6.1
+    uses: health-informatics-uon/workflows/.github/workflows/dependency-review.yml@a6df235e485b38a0dc87dad5c17126bbe582def9 # v 1.9.1
     secrets: inherit

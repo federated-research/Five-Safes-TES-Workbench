@@ -16,7 +16,7 @@ jobs:
     uses: ./.github/workflows/tests.yml
 
   release:
-    uses: health-informatics-uon/workflows/.github/workflows/semantic-release.yml@83cde33d81849fd85749625bf26326a30128e6ce # v 1.6.1
+    uses: health-informatics-uon/workflows/.github/workflows/semantic-release.yml@a6df235e485b38a0dc87dad5c17126bbe582def9 # v 1.9.1
     needs: testing
     with:
       node-version: "24"
